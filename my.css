@@ -1,0 +1,103 @@
+body{
+    margin: 0;
+}
+.her{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    align-items: center;
+
+}
+.btn{
+    color: aliceblue;
+    background-color: #ff5e7a;
+    border: none;
+    border-radius:  15px;
+    padding: 7px 15px;
+    
+}
+.btn:hover{
+    background-color: pink;
+}
+.her a {
+    color: beige;
+    padding: 0 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.her a:hover{
+    background-color: aqua;
+}
+.lad{
+    color: white;
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    border-radius: 0 0 40px 40px;
+}
+.lads{
+    width: 500px;
+}
+.sre input{
+    border-radius: 15px;
+    border: none;
+    padding-left: 010px;
+    padding-right: 10px;
+    height: 30px;
+outline: none;
+}
+.sre button{
+    position: absolute;
+     height: 32px;
+     left: 200px;
+    
+
+}
+.ig{
+    border-radius: 25px;
+}
+.an{
+    padding: 0 50px;
+}
+.an samp{
+    color: red;
+    text-transform: uppercase;
+    font-size: 14px
+}
+
+.mo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mo h1{
+    margin: 0;
+}
+.ca{
+    width: 200px;
+            background-color: #c8c8c8;
+            border-radius: 20px 20px 15px 15px;
+}
+.ig{
+    border-radius: 10px;
+}
+.hm{
+    border-radius: 10px;
+}
+.ig{
+    border-radius: 20px 20px 0px 0px;
+}
+.cb{
+    display: flex;
+            justify-content: space-between;
+            padding: 5px 25px;
+            align-items: center;
+}
+.moha{
+    display: flex;
+    gap: 12px;
+}
+
+
